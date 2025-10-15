@@ -1,0 +1,153 @@
+header{
+    background-image: url("Rectangle 2.png");
+    height: 300px;
+    background-size: cover;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: aqua;
+    padding: 20px;
+}
+
+body{
+    margin: 0;
+}
+
+nav a{
+    text-decoration: none;
+    color:lightseagreen
+}
+
+.about{
+    display: flex;
+    justify-content: space-around;
+    padding: 5px;
+}
+
+.text{
+    width: 500px ;
+}
+.container{
+    display: flex;
+    justify-content: space-around ;
+    flex-wrap: wrap;
+}
+.article{
+    padding: 20px;
+}
+
+.feedback{
+    display: flex;
+}
+
+.text1{
+    text-align: center;
+    color: darkblue;
+    font-size: 30px;
+}
+
+.button{
+    text-decoration: none;
+    color: darkblue;
+    padding: 20px;
+    border: 2px solid darkblue;
+    text-align: center;
+}
+
+.pxoto1{
+    width: 600px;
+}
+
+.dzvinok{
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: darkblue;
+    color: white;
+    margin-right: 20px; 
+}
+
+.meny{
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 4px solid darkblue;
+    color: darkblue; 
+}
+
+.cart{
+    display: flex;
+    width: 600px;
+}
+
+.container2{
+    padding: 40px;
+}
+
+.container2 img{
+    width: 400;
+}
+
+.photo{
+    width: 400px;
+}
+
+footer{
+    background-color: rgba(6, 221, 221, 0.832);
+    display: flex;
+    padding: 40px;
+    justify-content: space-around;
+}
+
+nav a:hover{
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(255, 200, 0);
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(38, 166, 209);
+}
+
+h3{
+    text-align: center;
+}
+
+.button:hover{
+      background-color: darkblue;
+      color: aliceblue;
+      transition: 0.3s;
+}
+
+.container img:hover {
+    border: 7px solid rgba(5, 115, 217, 0.841);
+    width: 300px;
+    height: 250px;
+    transition: 0.8s ease-out;
+    padding: 5px;
+}
+
+.container2 img:hover {
+    border: 7px solid rgba(5, 115, 217, 0.841);
+    width: 300px;
+    height: 250px;
+    transition: 0.8s ease-out;
+    padding: 5px;
+}
+
+.dzvinok:hover{
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 4px solid darkblue;
+    color: rgb(255, 180, 5);
+    transition: 0.5s;
+    background-color: transparent;
+}
+
+.meny:hover{
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: darkblue;
+    color: white;
+    margin-right: 20px;
+    transition: 0.5s;
+}
